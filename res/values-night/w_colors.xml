@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="w_bg">#FF16181C</color>
+    <color name="w_text1">#FFF1F2F4</color>
+    <color name="w_text2">#FF9AA0A8</color>
+    <color name="w_div">#FF2C3036</color>
+    <color name="w_btn">#FF262A30</color>
+    <color name="w_act">#FFF1F2F4</color>
+    <color name="w_act_text">#FF111316</color>
+    <color name="w_icon">#FFE6E8EB</color>
+    <color name="w_crit">#FFFF6B6B</color>
+    <color name="w_warn">#FFF2B94B</color>
+    <color name="w_ok">#FF5BD08A</color>
+    <color name="wy_bg">#FF16181C</color>
+    <color name="wy_text1">#FFF1F2F4</color>
+    <color name="wy_text2">#FF9AA0A8</color>
+    <color name="wy_div">#FF2C3036</color>
+    <color name="wy_btn">#FF262A30</color>
+    <color name="wy_act">#FFF1F2F4</color>
+    <color name="wy_act_text">#FF111316</color>
+    <color name="wy_icon">#FFE6E8EB</color>
+    <color name="wy_crit">#FFFF6B6B</color>
+    <color name="wy_warn">#FFF2B94B</color>
+    <color name="wy_ok">#FF5BD08A</color>
+</resources>

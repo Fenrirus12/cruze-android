@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/w_bg" android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingLeft="14dp" android:paddingRight="8dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+        <LinearLayout android:id="@+id/m1_box" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:paddingRight="10dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/m1_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—"
+                android:textColor="@color/w_text1" android:textSize="17sp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:id="@+id/m1_cap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""
+                android:textColor="@color/w_text2" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:layout_marginTop="2dp" />
+            <ImageView android:id="@+id/m1_bar" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="5dp"
+                android:scaleType="fitXY" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/m2_box" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:paddingRight="10dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/m2_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—"
+                android:textColor="@color/w_text1" android:textSize="17sp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:id="@+id/m2_cap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""
+                android:textColor="@color/w_text2" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:layout_marginTop="2dp" />
+            <ImageView android:id="@+id/m2_bar" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="5dp"
+                android:scaleType="fitXY" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/m3_box" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:paddingRight="10dp" android:paddingTop="2dp" android:paddingBottom="2dp">
+            <TextView android:id="@+id/m3_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—"
+                android:textColor="@color/w_text1" android:textSize="17sp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:id="@+id/m3_cap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""
+                android:textColor="@color/w_text2" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:layout_marginTop="2dp" />
+            <ImageView android:id="@+id/m3_bar" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="5dp"
+                android:scaleType="fitXY" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <ImageView android:id="@+id/b_fuel" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginLeft="6dp"
+            android:background="@drawable/w_btn" android:padding="9dp" android:src="@drawable/wi_fuel" android:contentDescription="Записать заправку" />
+        <ImageView android:id="@+id/b_qr" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginLeft="6dp"
+            android:background="@drawable/w_btn" android:padding="9dp" android:src="@drawable/wi_qr" android:contentDescription="Сканировать чек" />
+</LinearLayout>

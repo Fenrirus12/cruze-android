@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="fuel" android:enabled="true" android:icon="@drawable/sc_fuel"
+        android:shortcutShortLabel="@string/sc_fuel" android:shortcutLongLabel="@string/sc_fuel_long">
+        <intent android:action="ru.moykruz.app.action.FUEL" android:targetPackage="ru.moykruz.app" android:targetClass="ru.moykruz.app.QuickFuelActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="odo" android:enabled="true" android:icon="@drawable/sc_odo"
+        android:shortcutShortLabel="@string/sc_odo" android:shortcutLongLabel="@string/sc_odo_long">
+        <intent android:action="ru.moykruz.app.action.ODO" android:targetPackage="ru.moykruz.app" android:targetClass="ru.moykruz.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="qr" android:enabled="true" android:icon="@drawable/sc_qr"
+        android:shortcutShortLabel="@string/sc_qr" android:shortcutLongLabel="@string/sc_qr_long">
+        <intent android:action="ru.moykruz.app.action.QR" android:targetPackage="ru.moykruz.app" android:targetClass="ru.moykruz.app.ScanActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="search" android:enabled="true" android:icon="@drawable/sc_search"
+        android:shortcutShortLabel="@string/sc_search" android:shortcutLongLabel="@string/sc_search_long">
+        <intent android:action="ru.moykruz.app.action.SEARCH" android:targetPackage="ru.moykruz.app" android:targetClass="ru.moykruz.app.MainActivity" />
+    </shortcut>
+</shortcuts>

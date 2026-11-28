@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wy_bg">@android:color/system_neutral1_50</color>
+    <color name="wy_text1">@android:color/system_neutral1_900</color>
+    <color name="wy_text2">@android:color/system_neutral2_700</color>
+    <color name="wy_div">@android:color/system_neutral2_200</color>
+    <color name="wy_btn">@android:color/system_accent2_100</color>
+    <color name="wy_act">@android:color/system_accent1_600</color>
+    <color name="wy_act_text">@android:color/system_accent1_0</color>
+    <color name="wy_icon">@android:color/system_accent1_700</color>
+    <color name="wy_crit">#FFD93636</color>
+    <color name="wy_warn">#FFB7791F</color>
+    <color name="wy_ok">#FF2E9E5B</color>
+</resources>

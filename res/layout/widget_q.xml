@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/w_bg" android:orientation="vertical" android:gravity="center"
+    android:paddingLeft="10dp" android:paddingRight="10dp" android:paddingTop="10dp" android:paddingBottom="10dp">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+    <FrameLayout android:id="@+id/q_box" android:layout_width="70dp" android:layout_height="70dp">
+        <ImageView android:id="@+id/q_ring" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/q_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—"
+                android:textColor="@color/w_text1" android:textSize="16sp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:includeFontPadding="false" />
+            <TextView android:id="@+id/q_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="км"
+                android:textColor="@color/w_text2" android:textSize="10.5sp" android:maxLines="1" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginLeft="8dp">
+        <ImageView android:id="@+id/b_fuel" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginLeft="0dp"
+            android:background="@drawable/w_btn" android:padding="8dp" android:src="@drawable/wi_fuel" android:contentDescription="Записать заправку" />
+        <ImageView android:id="@+id/b_qr" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginTop="6dp"
+            android:background="@drawable/w_btn" android:padding="8dp" android:src="@drawable/wi_qr" android:contentDescription="Сканировать чек" />
+    </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/q_cap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""
+        android:textColor="@color/w_text1" android:textSize="12sp" android:fontFamily="sans-serif-medium" android:gravity="center"
+        android:maxLines="2" android:ellipsize="end" android:layout_marginTop="6dp" />
+    <TextView android:id="@+id/q_line" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""
+        android:textColor="@color/w_text2" android:textSize="11sp" android:gravity="center" android:maxLines="1" android:ellipsize="end" android:layout_marginTop="2dp" />
+</LinearLayout>

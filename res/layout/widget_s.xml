@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/w_bg" android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingLeft="10dp" android:paddingRight="6dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+    <ImageView android:id="@+id/s_icon" android:layout_width="18dp" android:layout_height="18dp" android:visibility="gone" android:src="@drawable/wi_wrench" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingLeft="2dp">
+        <TextView android:id="@+id/s_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—"
+            android:textColor="@color/w_text1" android:textSize="16sp" android:fontFamily="sans-serif-medium" android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:id="@+id/s_cap" android:layout_width="match_parent" android:layout_height="wrap_content" android:text=""
+            android:textColor="@color/w_text2" android:textSize="11sp" android:maxLines="2" android:ellipsize="end" android:layout_marginTop="2dp" />
+        <ImageView android:id="@+id/s_bar" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="4dp"
+            android:scaleType="fitXY" android:importantForAccessibility="no" />
+    </LinearLayout>
+    <ImageView android:id="@+id/b_fuel" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="4dp"
+            android:background="@drawable/w_btn" android:padding="8dp" android:src="@drawable/wi_fuel" android:contentDescription="Записать заправку" />
+    <ImageView android:id="@+id/b_qr" android:layout_width="30dp" android:layout_height="30dp" android:layout_marginLeft="4dp"
+            android:background="@drawable/w_btn" android:padding="8dp" android:src="@drawable/wi_qr" android:contentDescription="Сканировать чек" />
+</LinearLayout>
